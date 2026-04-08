@@ -1,0 +1,66 @@
+
+      body{
+        min-height: 100vh;
+        display:flex;
+        justify-content: center;
+        align-items: center;
+        background-color: rgb(38, 38, 38);
+      }
+      .number{
+        background-color: rgb(64, 64, 64);
+      }
+      .operator{
+        background-color: rgb(255, 200, 0);
+        font-size: 28px;
+      }
+      .action{
+        background-color: rgb(150, 150, 150);
+      }
+      .calculator-UI{
+        width: 400px;
+        height: 600px;
+      }
+      .top-div{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background-color: black;
+        width:400px;
+        height:200px;
+      }
+      .lower-div{
+        background-color: black;
+        padding-top:25px;
+        padding-bottom: 20px;
+        display:grid;
+        gap:5px;
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+        width: 400px;
+        height: 360px;
+      }
+      button{
+        border-radius: 40px;
+        border:none;
+        height: 80px;
+        font-size: 20px;
+        color: white;
+      }
+      button:hover{
+        filter: brightness(1.5);
+      }
+      .result-bar{
+        display: flex;
+        justify-content: right;
+        background-color: rgb(53, 76, 35);
+        border-radius: 20px;
+        width: 300px;
+        height: 60px;
+      }
+      #input{
+        padding-top:5px;
+        padding-right: 20px;
+        font-size: 40px;
+        color: white;
+        overflow-x: auto;
+      }
+    
